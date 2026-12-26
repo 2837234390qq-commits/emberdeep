@@ -1,0 +1,1 @@
+body{margin:0;background:#0a0605;color:#f5d7a1;font-family:Georgia,serif;overflow:hidden}#ui{position:fixed;inset:0;pointer-events:none;padding:20px}h1{letter-spacing:.4em;font-size:28px;margin:0;text-shadow:0 0 20px #ff6a00}#hud{margin-top:10px;font-size:18px}#msg{position:absolute;bottom:20px;left:20px;opacity:.8}canvas{display:block}
